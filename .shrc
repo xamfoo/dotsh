@@ -75,6 +75,7 @@ n () {
 
 _dotsh_path_init
 PATH="$(printf '%s:' \
+  "$HOME/.config/tmux/bin" \
   "$HOME/go/bin" \
   "$HOME/.local/opt/npm/current/node_modules/.bin" \
   "$HOME/.local/opt/node/current/bin" \
