@@ -2,6 +2,12 @@
 
 ## Install
 
+Run command below:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/xamfoo/dotsh/bootstrap/bootstrap.sh | bash
+```
+
 WARNING: This will replace the following initialization files in your home
 directory. Any existing files will be renamed as `*.bkup` files.
 
